@@ -8,7 +8,9 @@ env:
   environment: dev
 
 jobs: # stages
-  my-job: # stage
+  first-job: # stage
+    outputs:
+      version: "${{ steps.version.outputs.image-version }}"
     runs-on: ubuntu-latest # agent, ubuntu-latest is github hosted runner
     steps:
       - name: print env variables
