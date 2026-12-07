@@ -2,7 +2,7 @@ name: hello-world
 # triggers
 on: 
   push:
-  workflow_dispatch:
+  #workflow_dispatch:
 jobs: # stages
   my-job: # stage
     runs-on: ubuntu-latest # agent, ubuntu-latest is github hosted runner
@@ -13,5 +13,5 @@ jobs: # stages
       - name: step-2
         run: echo "I am learning Github Actions"
       
-      - name: step-3
-        run: echo "I love u Afrin"
+      # - name: step-3
+      #   run: echo "I love u Afrin"
