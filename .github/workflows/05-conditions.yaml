@@ -17,7 +17,7 @@ jobs: # stages
           echo "this is executed when main branch updated"
 
       - name: feature branch
-        if: github.ref_name != 'main' 
+        if: github.ref_name != 'main'  
         run: |
           sleep 30
           echo "this is executed when feature branch updated"
