@@ -12,3 +12,6 @@ jobs: # stages
 
       - name: step-2
         run: echo "I am learning Github Actions"
+      
+      - name: step-3
+        run: echo "I love u Afrin"
